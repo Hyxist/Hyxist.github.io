@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://hyxist.github.io/sitemap.xml
