@@ -17,10 +17,13 @@ github: Hyxist
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a junior undergraduate student in the <a href="https://cse.whu.edu.cn/" target="_blank">School of Cyber Science and Engineering</a> at Wuhan University. My research centers on <strong>Large Language Model (LLM) Security</strong>, with the goal of understanding hidden vulnerabilities in foundation models and developing principled mechanisms to evaluate and safeguard them.
+    I am a junior undergraduate student in the <a href="https://cse.whu.edu.cn/" target="_blank">School of Cyber Science and Engineering</a> at Wuhan University.
   </p>
   <p>
-    <strong>Research Interests:</strong> Representation &amp; Activation Steering, Backdoor Attacks &amp; Defenses, Safety Evaluation Benchmarks, and Multi-Agent Failure Attribution. Feel free to reach out via email for research discussions or collaborations.
+    <strong>Research Interests:</strong> My research lies at the intersection of <strong>LLM Security</strong> and <strong>Agent Security</strong>. I am broadly interested in identifying emerging vulnerabilities in foundation models and autonomous agents—including backdoor threats, representation manipulation, and multi-agent security risks—and exploring practical methods to evaluate and mitigate them.
+  </p>
+  <p>
+    Feel free to reach out via email for research discussions or collaborations.
   </p>
 
 # portrait_url: /assets/images/photos/portrait.jpg
