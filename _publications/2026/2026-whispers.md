@@ -4,6 +4,7 @@ date:           2026-12-01 00:01:00 +0800
 selected:       true
 pub:            "arXiv preprint arXiv:2612.07057"
 pub_date:       "2026"
+cover:          /assets/images/covers/whispers_one_ring.jpg
 authors:
   - Chen Chen
   - Jiaxin Gao
